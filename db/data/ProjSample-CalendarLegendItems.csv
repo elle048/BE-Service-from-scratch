@@ -1,0 +1,7 @@
+LegItemsID,text,type,category
+Legend1,Team building,Type08,calendar
+Legend2,Public holiday,Type13,calendar
+Legend3,Reminder,Type06,appointment
+Legend4,Private appointment,Type07,appointment
+Legend5,Out of office,Type03,appointment
+Legend6,Collaboration with other team members,Type07,appointment

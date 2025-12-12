@@ -1,0 +1,17 @@
+ItemsID,start,end,title,text,icon,type,url,category
+Item1,2020-09-18T09:00,2020-09-18T10:00,Payment reminder,sample text,sap-icon://desktop-mobile,Type06,http://sap.com,appointment
+Item2,2020-09-18T17:00,2020-09-18T17:30,Private appointment,sample text,sap-icon://desktop-mobile,Type07,http://sap.com,calendar
+Item3,2020-09-18T12:00,2020-09-18T13:00,Lunch,working,sap-icon://desktop-mobile,Type03,http://sap.com,calendar
+Item4,2020-09-16T08:30,2020-09-18T17:30,Workshop,Out of office,sap-icon://sap-ui5,Type07,http://sap.com,appointment
+Item5,2020-09-18T14:00,2020-09-18T16:30,Discussion with clients,working,sap-icon://desktop-mobile,Type04,http://sap.com,appointment
+Item6,2020-09-18T01:00,2020-09-18T02:00,Team meeting,online meeting,sap-icon://sap-ui5,Type04,http://sap.com,calendar
+Item7,2020-09-18T04:00,2020-09-18T06:30,Discussion with clients,working,sap-icon://desktop-mobile,Type08,http://sap.com,calendar
+Item8,2020-09-18T01:00,2020-09-18T02:00,Team meeting,online meeting,sap-icon://sap-ui5,Type04,http://sap.com,calendar
+Item9,2020-09-18T01:00,2020-09-18T02:00,Team meeting,Team building,sap-icon://sap-ui5,Type08,http://sap.com,calendar
+Item10,2020-09-18T01:00,2020-09-18T02:00,Team meeting,Public holiday,sap-icon://sap-ui5,Type13,http://sap.com,calendar
+Item11,2020-09-18T01:00,2020-09-18T02:00,Team meeting,Reminder,sap-icon://sap-ui5,Type06,http://sap.com,appointment
+Item12,2020-09-18T01:00,2020-09-18T02:00,Team meeting,Private appointment,sap-icon://sap-ui5,Type07,http://sap.com,appointment
+Item13,2020-09-18T01:00,2020-09-18T02:00,Team meeting,Out of office,sap-icon://sap-ui5,Type03,http://sap.com,appointment
+Item14,2020-09-18T01:00,2020-09-18T02:00,Team meeting,Collaboration with other team members,sap-icon://sap-ui5,Type07,http://sap.com,appointment
+Item15,2020-09-13,2020-09-14,Team meeting,Out of office,sap-icon://sap-ui5,Type08,http://sap.com,appointment
+Item16,2020-09-24,2020-09-24,Team meeting,Out of office,sap-icon://sap-ui5,Type13,http://sap.com,appointment

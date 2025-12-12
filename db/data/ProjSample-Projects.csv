@@ -1,0 +1,8 @@
+ProjectID,ProjectDescription,Status,Name,JobTitle,Icon,JobResponsibilities,HireDate,Photo
+P001,Upgrade internal network infrastructure,Pending,Laurent Dubois,Accounts Payable Manager,sap-icon://activity-individual,I am Laurent. I put great attention to detail.,Date(1376290800000),./images/smile.jpg
+P002,Develop new customer portal,In Progress,Sofia Ramirez,HR Specialist,sap-icon://employee,I handle recruitment and employee engagement.,Date(1556668800000),./images/girl.jpg
+P003,Implement data security compliance,Completed,James Carter,IT Support Analyst,sap-icon://technical-object,I ensure smooth IT operations and resolve technical issues.,Date(1376290800000),./images/smile.jpg
+P004,Migrate legacy applications to cloud,In Progress,Amira Khan,Marketing Coordinator,sap-icon://marketing-campaign,I manage campaigns and social media strategies.,Date(1556668800000),./images/girl.jpg
+P005,Launch marketing campaign for new product,Pending,Victor Chen,Financial Analyst,sap-icon://business-objects-explorer,I analyze financial data and prepare reports.,Date(1376290800000),./images/smile.jpg
+P006,Enhance mobile app user experience,Completed,Elena Petrova,Project Manager,sap-icon://kpi-managing-my-area,I oversee project timelines and deliverables.,Date(1640995200000),./images/girl.jpg
+P007,Set up disaster recovery environment,In Progress,Daniel Okafor,Procurement Officer,sap-icon://cart,I handle vendor negotiations and purchase orders.,Date(1609459200000),./images/smile.jpg
